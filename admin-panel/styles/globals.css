@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system; background: #0b1220; color: #e5e7eb; }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.card { background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 16px; }
+.btn { background: #2563eb; color: #fff; padding: 8px 12px; border-radius: 8px; border: none; cursor: pointer; }
+.btn.red { background: #ef4444; }
+.btn.yellow { background: #f59e0b; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { padding: 10px; border-bottom: 1px solid #1f2937; text-align: left; }
+.input { background: #0b1020; border: 1px solid #1f2937; color: #e5e7eb; border-radius: 8px; padding: 8px 10px; width: 100%; }
+.row { display: flex; gap: 12px; align-items: center; }
+.space { height: 16px; }
+a { color: #93c5fd; text-decoration: none; }
+nav { background: #0f172a; border-bottom: 1px solid #1f2937; padding: 12px 0; }
+nav .nav-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+nav .brand { font-weight: 700; }
+nav .right a { margin-left: 12px; }
